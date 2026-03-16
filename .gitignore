@@ -1,0 +1,5 @@
+../output
+../venv
+etl_errors.log
+../etl/__pycache__
+../source
