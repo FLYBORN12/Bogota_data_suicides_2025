@@ -1,5 +1,12 @@
-../output
-../venv
-etl_errors.log
-../etl/__pycache__
-../source
+#Carpetas
+output/
+venv/
+source/
+
+
+#ETL
+etl/__pycache__/
+**/etl/__pycache__/
+
+#Logs
+*.log
